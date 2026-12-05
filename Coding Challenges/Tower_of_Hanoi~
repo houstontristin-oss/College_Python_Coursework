@@ -1,0 +1,5 @@
+
+
+hanoi(N) :- move (N, 'A', 'C', 'B')
+move(1, From, To, _) :-
+
