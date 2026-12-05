@@ -1,2 +1,2 @@
 # College_Python_Coursework
-Collection of the last three years work of python programming work that I've managed to keep on my laptop
+This is a collection of the last three and a half years of college coursework mainly featuring the python programming language
